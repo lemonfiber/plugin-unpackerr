@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "unpackerr"
 name        = "Unpackerr"
-version     = "0.19.0"
+version     = "0.19.1"
 description = "Extracts archived releases so they can be imported"
 without_it  = "Some downloads never import"
 upstream    = "https://github.com/Unpackerr/unpackerr"
